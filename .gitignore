@@ -1,0 +1,7 @@
+# Publish only the main site files from the repository root.
+/*
+!/.gitignore
+!/index.html
+!/styles.css
+!/script.js
+!/favicon.svg
